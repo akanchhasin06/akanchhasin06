@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Building projects with Java & C++ | Exploring AWS & Cloud Architecture  <br><br>👯 Let’s collaborate on Web Apps, Open Source, and Cloud-based systems  <br><br>🤝 Currently leveling up in DSA & Backend Development  <br><br>🌱 Grinding Full-Stack , C++ , Problem Solving  <br><br>💬 Ask me about Java projects, AWS fundamentals, and coding logic  <br><br>⚡ AWS Jam Rank 51 | Class 12 student passionate about tech & cloud 🚀<br>
+🔭 Building projects with Java & C++ | Exploring AWS & Cloud Architecture  <br><br>👯 Let’s collaborate on Web Apps, Open Source, and Cloud-based systems  <br><br>🤝 Currently leveling up in DSA & Backend Development  <br><br>🌱 Grinding Full-Stack , C++ , Problem Solving  <br><br>💬 Ask me about Java projects, AWS fundamentals, and coding logic  <br><br>
 
 
 ## 🌐 Socials:
